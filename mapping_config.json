@@ -1,0 +1,68 @@
+
+{
+    "myntra": {
+        "Order ID": "invoice_no",
+        "Order Date": "invoice_date",
+        "State": "pos",
+        "GST Rate": "gst_rate",
+        "GST Amount": "gst_amount",
+        "Taxable Amount": "taxable_value",
+        "HSN": "hsn_code",
+        "Return Date": "return_date",
+        "Customer GSTIN": "gstin",
+        "Product Name": "product_name",
+        "Transaction Type": "transaction_type"
+    },
+    "ajio": {
+        "InvoiceNumber": "invoice_no",
+        "InvoiceDate": "invoice_date",
+        "PlaceOfSupply": "pos",
+        "TaxableValue": "taxable_value",
+        "GST%": "gst_rate",
+        "GSTAmount": "gst_amount",
+        "HSNCode": "hsn_code",
+        "ReturnDate": "return_date",
+        "BuyerGSTIN": "gstin",
+        "ItemName": "product_name",
+        "TxnType": "transaction_type"
+    },
+    "nykaa": {
+        "Order_No": "invoice_no",
+        "Order_Date": "invoice_date",
+        "Buyer_State": "pos",
+        "HSN_Code": "hsn_code",
+        "Taxable_Value": "taxable_value",
+        "GST_Percentage": "gst_rate",
+        "GST_Amount": "gst_amount",
+        "Return_Date": "return_date",
+        "Buyer_GSTIN": "gstin",
+        "Product": "product_name",
+        "Type": "transaction_type"
+    },
+    "amazon": {
+        "InvoiceNo": "invoice_no",
+        "InvoiceDate": "invoice_date",
+        "POSState": "pos",
+        "HSN": "hsn_code",
+        "TaxableValue": "taxable_value",
+        "GSTRate": "gst_rate",
+        "GSTAmount": "gst_amount",
+        "ReturnDate": "return_date",
+        "BuyerGSTIN": "gstin",
+        "Item": "product_name",
+        "OrderType": "transaction_type"
+    },
+    "flipkart": {
+        "Invoice_Number": "invoice_no",
+        "Invoice_Date": "invoice_date",
+        "State_Code": "pos",
+        "HSN_No": "hsn_code",
+        "Taxable_Value": "taxable_value",
+        "GST_Rate": "gst_rate",
+        "GST_Value": "gst_amount",
+        "Return_Date": "return_date",
+        "GSTIN": "gstin",
+        "Product_Name": "product_name",
+        "Transaction": "transaction_type"
+    }
+}
